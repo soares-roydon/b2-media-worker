@@ -1,0 +1,12 @@
+# Copy this file to .dev.vars for local `npm run dev` testing.
+# In production, set secrets via:
+#   npx wrangler secret put S3_ACCESS_KEY
+#   npx wrangler secret put S3_SECRET_KEY
+
+S3_ACCESS_KEY=your-b2-key-id
+S3_SECRET_KEY=your-b2-application-key
+
+# Optional local overrides for wrangler.toml [vars]:
+# S3_ENDPOINT=https://s3.eu-central-003.backblazeb2.com
+# S3_REGION=eu-central-003
+# S3_BUCKET=your-private-bucket

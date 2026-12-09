@@ -1,0 +1,22 @@
+name = "b2-media-worker"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[vars]
+# Backblaze B2 S3-compatible endpoint (with or without https://)
+S3_ENDPOINT = "https://s3.eu-central-003.backblazeb2.com"
+# Bucket region matching your B2 S3 endpoint
+S3_REGION = "eu-central-003"
+# Private Backblaze B2 bucket name
+S3_BUCKET = "travelbuddy-media"
+
+# Fallback Cache-Control applied only when upstream B2 omits Cache-Control
+CACHE_CONTROL_DEFAULT = "public, max-age=3600"
+
+# CORS header for browser/app asset loading
+CORS_ALLOW_ORIGIN = "*"
+
+# Optional comma-separated key prefix filters (leave empty for a general CDN)
+# Example for TravelBuddy: DENIED_PREFIXES = "uploads/raw/"
+ALLOWED_PREFIXES = ""
+DENIED_PREFIXES = ""
